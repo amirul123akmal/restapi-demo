@@ -125,3 +125,6 @@ _modules/*
 /results/
 /phpunit*.xml
 writable/*
+node_modules/*
+vendor/*
+public/css/output.css
