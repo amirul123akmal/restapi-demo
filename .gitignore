@@ -128,3 +128,4 @@ writable/*
 node_modules/*
 vendor/*
 public/css/output.css
+restapi-demo.code-workspace
